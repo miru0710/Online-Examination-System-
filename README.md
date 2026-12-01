@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225220063
+# Name:MIRUDHULA.N
+# Date:01/12/2026
 
 
 # AIM:
@@ -57,6 +57,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="835" height="547" alt="image" src="https://github.com/user-attachments/assets/2304d494-ee1a-48fa-9c4c-7b814ea598a0" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -65,6 +66,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="1027" height="857" alt="image" src="https://github.com/user-attachments/assets/d5328d59-f9b1-4fee-9d84-33e464e624be" />
 
 
 
@@ -116,6 +118,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="937" height="743" alt="image" src="https://github.com/user-attachments/assets/2c01adfb-138d-4882-9f92-382996de3daa" />
 
 
 
