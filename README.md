@@ -81,6 +81,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1554" height="1012" alt="image" src="https://github.com/user-attachments/assets/2d728251-acb0-4cb0-86b6-616feab270be" />
 
 
 
@@ -98,6 +99,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="480" height="912" alt="image" src="https://github.com/user-attachments/assets/fdceb4fe-e9be-4af8-ad43-217d05977e29" />
 
 
 
